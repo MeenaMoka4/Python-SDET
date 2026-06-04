@@ -1,3 +1,7 @@
 Name : Meena
 Marks :90
+<<<<<<< HEAD
 Folder 1 changes
+=======
+folder 2 changes
+>>>>>>> b227368 (commt)
